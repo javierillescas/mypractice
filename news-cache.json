@@ -1,6 +1,52 @@
 {
-  "lastUpdated": "2026-11-29T15:03:01.292Z",
+  "lastUpdated": "2026-11-30T18:21:53.711Z",
   "articles": [
+    {
+      "id": "abovethelaw-com-2026-11-legal-ethics-roundup-martin-loses-ethics-bid-doj-corrupt",
+      "title": "Legal Ethics Roundup: Martin Loses Ethics Bid, DOJ Corruption Prosecutions In Peril, AI Hallucination = Lawyer Suspension, Creative Court Filings, Alito v. Raskin, CA Lawyer Misconduct Surge & More",
+      "url": "https://abovethelaw.com/2026/11/legal-ethics-roundup-martin-loses-ethics-bid-doj-corruption-prosecutions-in-peril-ai-hallucination-lawyer-suspension-creative-court-filings-alito-v-raskin-ca-lawyer-misconduct-surge-mor/",
+      "source": "Above the Law",
+      "region": "US",
+      "date": "2026-11-30T17:59:00.000Z",
+      "summary": "Your tour of all things related to lawyer and judicial ethics, with University of Houston law professor Renee Knake Jefferson.\nThe post Legal Ethics Roundup: Martin Loses Ethics Bid, DOJ Corruption Prosecutions In Peril, AI Hallucination = Lawyer Suspension, Creative Court Filings, Alito v. Raskin, CA Lawyer Misconduct Surge & More appeared first on Above the Law.",
+      "tags": [
+        "AI in Law",
+        "Regulation",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 4
+    },
+    {
+      "id": "www-legalfutures-co-uk-latest-news-judge-law-firm-used-to-perpetrate-major-perso",
+      "title": "Judge: Law firm used to perpetrate major personal injury fraud",
+      "url": "https://www.legalfutures.co.uk/latest-news/judge-law-firm-used-to-perpetrate-major-personal-injury-fraud",
+      "source": "Legal Futures",
+      "region": "UK",
+      "date": "2026-11-30T00:07:16.000Z",
+      "summary": "A Bradford law firm was “a vehicle through which a major fraud has been perpetrated” with fake medical reports for low-value personal injury claims, a court has found.\nThe post Judge: Law firm used to perpetrate major personal injury fraud appeared first on Legal Futures.",
+      "tags": [
+        "AI in Law",
+        "Legal Market",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 4
+    },
+    {
+      "id": "www-legalfutures-co-uk-latest-news-judge-kc-cannot-quiz-oligarchs-wife-about-sol",
+      "title": "Judge: KC cannot quiz oligarch’s wife about solicitor appointment",
+      "url": "https://www.legalfutures.co.uk/latest-news/judge-kc-cannot-quiz-oligarchs-wife-about-solicitor-appointment",
+      "source": "Legal Futures",
+      "region": "UK",
+      "date": "2026-11-30T00:01:17.000Z",
+      "summary": "The High Court has refused to allow counsel for the husband in a high-profile divorce case to ask the wife why she made an appointment with solicitors back in 2014.\nThe post Judge: KC cannot quiz oligarch’s wife about solicitor appointment appeared first on Legal Futures.",
+      "tags": [
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
     {
       "id": "www-legalfutures-co-uk-associate-news-building-sustainable-legal-careers-in-the-",
       "title": "Building sustainable legal careers in the age of AI: Why the human touch still matters",
@@ -1753,35 +1799,6 @@
       "summary": "The CPS has again cited a fictitious authority to the High Court, which decided that, while “unsatisfactory”, it did not matter to the outcome.\nThe post CPS puts another fictitious case before High Court appeared first on Legal Futures.",
       "tags": [
         "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "blogs-thomsonreuters-com-legal-blog-redline-comparison-guide-for-legal-ai-softwa",
-      "title": "Redline comparison guide for legal AI software",
-      "url": "https://blogs.thomsonreuters.com/legal-blog/redline-comparison-guide-for-legal-ai-software/",
-      "source": "Thomson Reuters",
-      "region": "Global",
-      "date": "2026-10-31T01:01:16.000Z",
-      "summary": "In beta testing ahead of launch, lawyers stopped comparing CoCounsel Legal to other AI solutions. They started comparing it …\nThe post Redline comparison guide for legal AI software appeared first on Thomson Reuters Law Blog.",
-      "tags": [
-        "AI in Law",
-        "Legal Tech"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "verfassungsblog-de-african-constitutionalism-beyond-reception-",
-      "title": "African Constitutionalism Beyond Reception",
-      "url": "https://verfassungsblog.de/african-constitutionalism-beyond-reception/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-10-30T16:16:21.000Z",
-      "summary": "African constitutionalism is often approached through the language of reception. International human rights standards are incorporated into constitutions, treaties are given domestic effect, courts draw upon international jurisprudence, and regional instruments adapt international commitments to African contexts. Yet this perspective leaves a fundamental question unresolved: What happens to the le",
-      "tags": [
         "Legal Reasoning"
       ],
       "relevance": "medium",
