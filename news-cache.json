@@ -1,6 +1,36 @@
 {
-  "lastUpdated": "2026-12-03T06:13:56.742Z",
+  "lastUpdated": "2026-12-04T14:19:28.737Z",
   "articles": [
+    {
+      "id": "verfassungsblog-de-a-passive-trap-",
+      "title": "A Passive Trap",
+      "url": "https://verfassungsblog.de/a-passive-trap/",
+      "source": "Verfassungsblog",
+      "region": "EU",
+      "date": "2026-12-04T08:46:51.000Z",
+      "summary": "On 24 November 2026, the ECtHR delivered three disputed judgments concerning the “instrumentalization” of migration by Belarus. The core question was whether the ECtHR would uphold the absolute nature of Art. 3. Beyond that, the case addresses another battlefield in the background. Over the dissent of four judges, the Court in A.R. and Others limited the reach of extraterritorial jurisdiction in m",
+      "tags": [
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 5
+    },
+    {
+      "id": "www-lawnext-com-2026-12-aba-website-goes-down-due-to-ai-powered-attacks-html",
+      "title": "ABA Website Goes Down Due to AI-Powered Attacks",
+      "url": "https://www.lawnext.com/2026/12/aba-website-goes-down-due-to-ai-powered-attacks.html",
+      "source": "LawNext",
+      "region": "US",
+      "date": "2026-12-03T17:56:08.000Z",
+      "summary": "The American Bar Association’s website is down due to what the ABA described as a high volume of AI-powered malicious activity. A notice posted yesterday to the site, and still up as of this writing, said that the ABA is working to restore full access. BleepingComputer reports that the site was taken down on Nov. […]",
+      "tags": [
+        "AI in Law",
+        "Regulation",
+        "In-House Counsel"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
     {
       "id": "abovethelaw-com-2026-12-top-10-biglaw-firm-announces-raises-and-bonuses-with-ext",
       "title": "Top 10 Biglaw Firm Announces Raises And Bonuses, With Extra Cash For Senior Associates & Big Billers",
@@ -1744,96 +1774,6 @@
       ],
       "relevance": "medium",
       "score": 3
-    },
-    {
-      "id": "verfassungsblog-de-counter-terrorism-law-and-free-speech-on-campus-",
-      "title": "Counter-Terrorism Law and Free Speech on Campus",
-      "url": "https://verfassungsblog.de/counter-terrorism-law-and-free-speech-on-campus/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-11-04T13:20:02.000Z",
-      "summary": "A rare Equality Act 2010 challenge to a referral under Prevent, the UK’s counter-terrorism programme for identifying and responding to suspected signs of radicalisation, has ended with a County Court finding that a school unlawfully discriminated against a Muslim schoolboy. Although a first-instance decision, the ruling has important implications for universities. The case foregrounds a risk inher",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 5
-    },
-    {
-      "id": "ukconstitutionallaw-org-2026-11-04-bernard-keenan-and-ewan-smith-proscription-pr",
-      "title": "Bernard Keenan and Ewan Smith: Proscription, Proportion and Palestine Action – Part 2",
-      "url": "https://ukconstitutionallaw.org/2026/11/04/bernard-keenan-and-ewan-smith-proscription-proportion-and-palestine-action-part-2/",
-      "source": "UK Constitutional Law",
-      "region": "UK",
-      "date": "2026-11-04T09:00:00.000Z",
-      "summary": "Introduction Part 1 of this post explained the central problem in the Ammori litigation. We summarized why the Divisional Court ([2026] EWHC 292 (Admin) thought the Home Secretary’s decision to proscribe Palestine Action was unlawful, and why the Court of Appeal ([2026] EWCA Civ 721)) reversed that decision. We also highlighted how each court approached […]",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 5
-    },
-    {
-      "id": "www-legalfutures-co-uk-latest-news-sra-keeping-close-eye-on-accumulator-law-firm",
-      "title": "SRA “keeping close eye” on accumulator law firms",
-      "url": "https://www.legalfutures.co.uk/latest-news/sra-keeping-close-eye-on-accumulator-law-firms",
-      "source": "Legal Futures",
-      "region": "UK",
-      "date": "2026-11-04T00:07:56.000Z",
-      "summary": "The Solicitors Regulation Authority is conducting monthly “intelligence-led reviews and risk assessments” of so-called accumulator firms, it has emerged.\nThe post SRA “keeping close eye” on accumulator law firms appeared first on Legal Futures.",
-      "tags": [
-        "Regulation",
-        "In-House Counsel",
-        "Legal Market"
-      ],
-      "relevance": "medium",
-      "score": 4
-    },
-    {
-      "id": "www-lawnext-com-2026-11-netdocuments-cpo-dan-hauck-on-the-companys-redesigned-pl",
-      "title": "NetDocuments CPO Dan Hauck on the Company’s Redesigned Platform, the Legal Context Graph, and Building an Agentic DMS",
-      "url": "https://www.lawnext.com/2026/11/netdocuments-cpo-dan-hauck-on-the-companys-redesigned-platform-the-legal-context-graph-and-building-an-agentic-dms.html",
-      "source": "LawNext",
-      "region": "US",
-      "date": "2026-11-03T19:56:31.000Z",
-      "summary": "As NetDocuments rolls out a completely redesigned user experience, a new Microsoft 365 integration, and real-time co-authoring, LawNext host Bob Ambrogi speaks with Chief Product Officer Dan Hauck in an episode recorded live at the company’s Inspire conference in Orlando in October. Hauck, who last appeared on the show in 2022, explains how the company […]",
-      "tags": [
-        "AI in Law",
-        "Legal Tech"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "verfassungsblog-de-the-clock-is-ticking-",
-      "title": "The Clock Is Ticking",
-      "url": "https://verfassungsblog.de/the-clock-is-ticking/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-11-03T17:00:20.000Z",
-      "summary": "After sanctioning the ICC Prosecutor, its Deputy Prosecutors and several judges, including its President, the US has now issued sanctions on the International Criminal Court itself. On 9 October 2026, the same day on which the Norwegian Nobel Committee awarded the Peace Prize to Navi Pillay, a former judge of the ICC, the US added the Court to its sanctions list. European governments have condemne",
-      "tags": [
-        "In-House Counsel",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "verfassungsblog-de-the-purcell-principle-",
-      "title": "The Purcell Principle",
-      "url": "https://verfassungsblog.de/the-purcell-principle/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-11-03T11:10:40.000Z",
-      "summary": "There exists a doctrine in twenty-first-century Supreme Court decision-making called ‘the Purcell principle.’ The term refers to the concept that generally guides federal courts to leave in place the status quo of election processes when election day is near. Purcell’s intention is to prevent confusion among voters, but the principle has become an encompassing excuse for the justices to modify ele",
-      "tags": [
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 5
     }
   ]
 }
