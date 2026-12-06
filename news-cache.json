@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:12:53.321Z",
+  "lastUpdated": "2026-12-06T15:14:29.096Z",
   "articles": [
     {
       "id": "verfassungsblog-de-new-delhi-in-brasilia-",
@@ -1695,85 +1695,6 @@
       ],
       "relevance": "medium",
       "score": 3
-    },
-    {
-      "id": "www-lawnext-com-2026-11-introducing-simpledocs-360-ai-native-contract-lifecycle-",
-      "title": "Introducing SimpleDocs 360: AI-Native Contract Lifecycle Management",
-      "url": "https://www.lawnext.com/2026/11/introducing-simpledocs-360-ai-native-contract-lifecycle-management.html",
-      "source": "LawNext",
-      "region": "US",
-      "date": "2026-11-06T13:00:00.000Z",
-      "summary": "The promise of CLM, without the complexity. MIAMI, FL — November 2026 — SimpleDocs, an award-winning provider of AI-powered contract solutions and parent company of Law Insider, today announced the launch of SimpleDocs 360, a comprehensive AI-native contract lifecycle management (CLM) platform designed to simplify how organizations manage contracts. For years, traditional CLM systems have […]",
-      "tags": [
-        "AI in Law",
-        "Legal Tech"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-legalfutures-co-uk-features-regulation-and-compliance-first-tier-complaints-",
-      "title": "Regulation and compliance: First-tier complaints handling",
-      "url": "https://www.legalfutures.co.uk/features/regulation-and-compliance-first-tier-complaints-handling",
-      "source": "Legal Futures",
-      "region": "UK",
-      "date": "2026-11-06T11:19:08.000Z",
-      "summary": "By Legal Futures Associate DG Legal Law firms should prepare for increased regulatory scrutiny of complaints handling in late 2026 and throughout 2027, as the Solicitors Regulation Authority (SRA) and Legal Ombudsman (LeO) continue to focus on how effectively first-tier… Read More\nThe post Regulation and compliance: First-tier complaints handling appeared first on Legal Futures.",
-      "tags": [
-        "AI in Law",
-        "Regulation",
-        "Legal Market"
-      ],
-      "relevance": "high",
-      "score": 6
-    },
-    {
-      "id": "verfassungsblog-de-defending-indigenous-territories-through-law-and-collective-p",
-      "title": "Defending Indigenous Territories Through Law and Collective Power",
-      "url": "https://verfassungsblog.de/defending-indigenous-territories-through-law-and-collective-power/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-11-06T10:55:38.000Z",
-      "summary": "Law’s capacity to transform unequal power relations depends on how legal action supports community organising and whether this support remains guided by communities’ own priorities and decisions. This matters because energy projects begin to transform territories before construction starts: Contracts establish claims over land, permits authorise particular uses, and administrative procedures deter",
-      "tags": [
-        "AI in Law",
-        "Legal Tech",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-legalfutures-co-uk-latest-news-judge-aghast-at-law-firms-objections-to-draft",
-      "title": "Judge aghast at law firm’s objections to draft judgment",
-      "url": "https://www.legalfutures.co.uk/latest-news/judge-aghast-at-law-firms-objections-to-draft-judgment",
-      "source": "Legal Futures",
-      "region": "UK",
-      "date": "2026-11-06T00:05:23.000Z",
-      "summary": "A judge has described a letter from a claimant’s solicitors on his draft judgment as “about as far away from the conduct expected of solicitors conducting litigation as it is possible to get”.\nThe post Judge aghast at law firm’s objections to draft judgment appeared first on Legal Futures.",
-      "tags": [
-        "AI in Law",
-        "Legal Market",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 5
-    },
-    {
-      "id": "www-lawnext-com-2026-11-clio-wants-to-bring-ai-to-the-judiciary-but-50-state-sur",
-      "title": "Clio Wants To Bring AI to the Judiciary, But 50-State Survey Reveals Policies Differ in Whether They Allow It",
-      "url": "https://www.lawnext.com/2026/11/clio-wants-to-bring-ai-to-the-judiciary-but-50-state-survey-reveals-policies-differ-in-whether-they-allow-it.html",
-      "source": "LawNext",
-      "region": "US",
-      "date": "2026-11-05T16:57:01.000Z",
-      "summary": "As I have reported here, the legal technology company Clio is making a big push into the judiciary. It wants to develop AI tools to make judges’ jobs easier, and it has even trademarked the phrase “judiciary-grade AI.” To that end, Clio has made two key hires: Pablo Arredondo, the Casetext cofounder who joined Clio […]",
-      "tags": [
-        "AI in Law",
-        "Legal Tech",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 4
     }
   ]
 }
