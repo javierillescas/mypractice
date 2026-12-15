@@ -1,6 +1,94 @@
 {
-  "lastUpdated": "2026-12-13T20:54:14.136Z",
+  "lastUpdated": "2026-12-15T00:31:59.365Z",
   "articles": [
+    {
+      "id": "www-legalfutures-co-uk-latest-news-barrister-suspended-for-copy-and-paste-judici",
+      "title": "Barrister suspended for “copy and paste” judicial review",
+      "url": "https://www.legalfutures.co.uk/latest-news/barrister-suspended-for-copy-and-paste-judicial-review",
+      "source": "Legal Futures",
+      "region": "UK",
+      "date": "2026-12-15T00:07:38.000Z",
+      "summary": "A barrister who admitted that a judicial review he lodged was effectively a ‘copy and paste’ of an earlier appeal in the same case has been suspended for 12 months.\nThe post Barrister suspended for “copy and paste” judicial review appeared first on Legal Futures.",
+      "tags": [
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "www-abajournal-com-news-article-california-judge-disciplined-after-presiding-ove",
+      "title": "Judge disciplined after presiding over DUI cases while intoxicated, judicial commission says",
+      "url": "https://www.abajournal.com/news/article/california-judge-disciplined-after-presiding-over-dui-cases-while-intoxicated/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+      "source": "ABA Journal",
+      "region": "US",
+      "date": "2026-12-14T16:11:00.000Z",
+      "summary": "",
+      "tags": [
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "www-scotusblog-com-2026-12-a-collision-between-markets-the-kalshi-litigation-bef",
+      "title": "A collision between markets: The Kalshi litigation before the Supreme Court",
+      "url": "https://www.scotusblog.com/2026/12/a-collision-between-markets-the-kalshi-litigation-before-the-court/",
+      "source": "SCOTUSblog",
+      "region": "US",
+      "date": "2026-12-14T14:30:00.000Z",
+      "summary": "",
+      "tags": [
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "www-legalfutures-co-uk-associate-news-oneadvanced-launches-the-uks-first-live-le",
+      "title": "OneAdvanced launches the UK’s first live Legal Benchmarking for UK law firms",
+      "url": "https://www.legalfutures.co.uk/associate-news/oneadvanced-launches-the-uks-first-live-legal-benchmarking-for-uk-law-firms",
+      "source": "Legal Futures",
+      "region": "UK",
+      "date": "2026-12-14T11:06:49.000Z",
+      "summary": "New IQ capability will enable law firms to compare performance against current, anonymised peer data of thousands of law firms, driving improved pricing, productivity, profitability and growth\nThe post OneAdvanced launches the UK’s first live Legal Benchmarking for UK law firms appeared first on Legal Futures.",
+      "tags": [
+        "AI in Law",
+        "Legal Market"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "www-artificiallawyer-com-2026-12-14-absorb-the-knowledge-the-borg-understand-leg",
+      "title": "Absorb the Knowledge! – The Borg Understand Legal AI",
+      "url": "https://www.artificiallawyer.com/2026/12/14/absorb-the-knowledge-the-borg-understand-legal-ai/",
+      "source": "Artificial Lawyer",
+      "region": "Global",
+      "date": "2026-12-14T09:23:56.000Z",
+      "summary": "When I joined the world of strategy consulting in 2008, the primary merger goal of law firms was to boost their geographical footprint. Today, there ...",
+      "tags": [
+        "AI in Law",
+        "Legal Market"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "abovethelaw-com-2026-12-running-up-that-cahill-see-generally-",
+      "title": "Running Up That Cahill — See Generally",
+      "url": "https://abovethelaw.com/2026/12/running-up-that-cahill-see-generally/",
+      "source": "Above the Law",
+      "region": "US",
+      "date": "2026-12-14T00:12:14.000Z",
+      "summary": "Hogan Lovells Has A Type: After talks with DLA Piper fell apart, Cahill Gordon agreed to combine with Hogan Lovells Cadwalader, the firm that already absorbed Stroock refugees and Wall Street's oldest law firm.\n\n\nDig Up, Stupid: DHS General Counsel James Percival accused Judge Noël Wise of leaking sealed ICE bodycam footage, only for the judge to point out that the government filed it publicly in ",
+      "tags": [
+        "In-House Counsel",
+        "Legal Market",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
     {
       "id": "abovethelaw-com-2026-12-this-elite-biglaw-firm-lost-a-name-partner-to-the-suprem",
       "title": "This Elite Biglaw Firm Lost A Name Partner To The Supreme Court",
@@ -1606,21 +1694,6 @@
       ],
       "relevance": "medium",
       "score": 4
-    },
-    {
-      "id": "abovethelaw-com-2026-11-ai-in-our-courts-useful-or-a-magic-8-ball-",
-      "title": "AI In Our Courts: Useful Or A Magic 8 Ball?",
-      "url": "https://abovethelaw.com/2026/11/ai-in-our-courts-useful-or-a-magic-8-ball/",
-      "source": "Above the Law",
-      "region": "US",
-      "date": "2026-11-13T22:35:00.000Z",
-      "summary": "The difference between how two judges looked at AI and its use could not be more stark. \nThe post AI In Our Courts: Useful Or A Magic 8 Ball? appeared first on Above the Law.",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
     }
   ]
 }
