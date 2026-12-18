@@ -1,6 +1,128 @@
 {
-  "lastUpdated": "2026-12-17T12:22:12.080Z",
+  "lastUpdated": "2026-12-18T11:58:36.338Z",
   "articles": [
+    {
+      "id": "verfassungsblog-de-the-courts-child-",
+      "title": "The Court’s Child",
+      "url": "https://verfassungsblog.de/the-courts-child/",
+      "source": "Verfassungsblog",
+      "region": "EU",
+      "date": "2026-12-18T11:28:46.000Z",
+      "summary": "Courts are an overlooked stakeholder in platform governance as they influence how responsibilities, duties, and safeguards are defined and applied to internet platforms. In 2025 the Brazilian Supreme Federal Court (STF) flipped the intermediary legal framework on plattform regulation on its head. The outcome of these recent changes, triggered in Brazil by a consequential court decision, marks a si",
+      "tags": [
+        "Regulation",
+        "Legal Tech",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 4
+    },
+    {
+      "id": "ukconstitutionallaw-org-2026-12-18-dane-luo-and-sylvia-lawrence-courts-considera",
+      "title": "Dane Luo and Sylvia Lawrence: Courts, considerations and CREEDNZ: Revisiting Cooke J’s “so obviously material” test in England and Wales, New Zealand and Australia",
+      "url": "https://ukconstitutionallaw.org/2026/12/18/dane-luo-and-sylvia-lawrence-courts-considerations-and-creednz-revisiting-cooke-js-so-obviously-material-test-in-england-and-wales-new-zealand-and-australia/",
+      "source": "UK Constitutional Law",
+      "region": "UK",
+      "date": "2026-12-18T09:00:00.000Z",
+      "summary": "The concept of relevant and irrelevant considerations is of central importance to decision-making by public authorities. But as Lord Carnwath JSC explains in Samuel Smith [2020] UKSC 3, there is a difference between “necessarily relevant” (or mandatory) factors that the law compels consideration and “potentially relevant” (or permissible) factors that the law empowers a decision-maker […]",
+      "tags": [
+        "AI in Law",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "abovethelaw-com-2026-12-have-we-tried-turning-the-arkansas-supreme-court-off-and",
+      "title": "Have We Tried Turning The Arkansas Supreme Court Off And On Again To See If It Works?",
+      "url": "https://abovethelaw.com/2026/12/have-we-tried-turning-the-arkansas-supreme-court-off-and-on-again-to-see-if-it-works/",
+      "source": "Above the Law",
+      "region": "US",
+      "date": "2026-12-17T19:32:00.000Z",
+      "summary": "It started with a bar exam scoring scandal and it's become an absolute trainwreck.\nThe post Have We Tried Turning The Arkansas Supreme Court Off And On Again To See If It Works? appeared first on Above the Law.",
+      "tags": [
+        "AI in Law",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "www-lawnext-com-2026-12-law-firm-presidio-legal-launches-ai-assisted-venture-fin",
+      "title": "Law Firm Presidio Legal Launches AI-Assisted Venture Financing Portal Built with Tech from August",
+      "url": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html",
+      "source": "LawNext",
+      "region": "US",
+      "date": "2026-12-17T17:07:26.000Z",
+      "summary": "Presidio Legal, a San Francisco-based law firm that represents venture-backed startups, today launched an AI-assisted portal that lets founders submit the details of a financing round and get draft documents faster. The firm built the portal with August, a legal AI company that helps law firms codify their expertise, which served as its design and […]",
+      "tags": [
+        "AI in Law",
+        "Legal Market"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "verfassungsblog-de-courts-platforms-society-",
+      "title": "Courts, Platforms and Society",
+      "url": "https://verfassungsblog.de/courts-platforms-society/",
+      "source": "Verfassungsblog",
+      "region": "EU",
+      "date": "2026-12-17T16:52:41.000Z",
+      "summary": "Courts have become central actors in expanding the legal responsibility of digital platforms in both the EU and Brazil. In the EU, recent judgments of the Court of Justice have given clarity on the Court’s attitude regarding the enforcement and interpretation of the DSA. Russmedia and Coyote System show that the Court will not defer to every policy choice embedded in the current regulatory framewo",
+      "tags": [
+        "Regulation",
+        "Legal Tech",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 4
+    },
+    {
+      "id": "www-legalfutures-co-uk-associate-news-switching-legal-case-management-software-w",
+      "title": "Switching legal case management software: What to expect when you move to Redbrick",
+      "url": "https://www.legalfutures.co.uk/associate-news/switching-legal-case-management-software-what-to-expect-when-you-move-to-redbrick",
+      "source": "Legal Futures",
+      "region": "UK",
+      "date": "2026-12-17T16:37:05.000Z",
+      "summary": "What happens to your data if you decide to move on? We encourage firms to understand the arrangements from the outset, so they can make an informed decision with confidence.\nThe post Switching legal case management software: What to expect when you move to Redbrick appeared first on Legal Futures.",
+      "tags": [
+        "Legal Tech",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "www-abajournal-com-news-article-judge-finds-lawyers-for-camp-mystic-owners-acted",
+      "title": "Lawyers for Camp Mystic owners acted in bad faith in flood death lawsuit, judge finds",
+      "url": "https://www.abajournal.com/news/article/judge-finds-lawyers-for-camp-mystic-owners-acted-in-bad-faith-in-flood-death-lawsuit/?utm_source=feeds&utm_medium=rss&utm_campaign=site_rss_feeds",
+      "source": "ABA Journal",
+      "region": "US",
+      "date": "2026-12-17T16:15:00.000Z",
+      "summary": "",
+      "tags": [
+        "AI in Law",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "www-scotusblog-com-2026-12-court-adds-major-cases-to-oral-argument-docket-",
+      "title": "Court adds major cases to oral argument docket",
+      "url": "https://www.scotusblog.com/2026/12/court-adds-major-cases-to-oral-argument-docket/",
+      "source": "SCOTUSblog",
+      "region": "US",
+      "date": "2026-12-17T14:00:00.000Z",
+      "summary": "The justices will address large-capacity magazines and E. Jean Carroll’s defamation suit against President Trump.",
+      "tags": [
+        "AI in Law",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 4
+    },
     {
       "id": "www-legalfutures-co-uk-latest-news-cleaning-house-sra-board-members-leave-after-",
       "title": "Cleaning house? SRA board members leave after new chair takes reins",
@@ -1703,127 +1825,6 @@
       ],
       "relevance": "medium",
       "score": 3
-    },
-    {
-      "id": "www-legalfutures-co-uk-latest-news-claimant-libel-lawyers-should-have-to-investi",
-      "title": "Claimant libel lawyers “should have to investigate truth” of cases",
-      "url": "https://www.legalfutures.co.uk/latest-news/claimant-libel-lawyers-should-have-to-investigate-truth-of-cases",
-      "source": "Legal Futures",
-      "region": "UK",
-      "date": "2026-11-18T00:07:23.000Z",
-      "summary": "Solicitors should not be able to launch libel litigation without investigating the truth of the cases made by their clients, MPs have been told.\nThe post Claimant libel lawyers “should have to investigate truth” of cases appeared first on Legal Futures.",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-legalfutures-co-uk-latest-news-startup-focused-law-firm-acquires-ai-platform",
-      "title": "Startup-focused law firm acquires AI platform to boost services",
-      "url": "https://www.legalfutures.co.uk/latest-news/startup-focused-law-firm-acquires-ai-platform-to-boost-services",
-      "source": "Legal Futures",
-      "region": "UK",
-      "date": "2026-11-18T00:05:08.000Z",
-      "summary": "A law firm that specialises in founder-led, high-growth companies – and is backed by a tech entrepreneurs’ forum – has acquired AI legal platform Tilder.\nThe post Startup-focused law firm acquires AI platform to boost services appeared first on Legal Futures.",
-      "tags": [
-        "AI in Law",
-        "Legal Market",
-        "Legal Tech"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-legalfutures-co-uk-latest-news-fight-for-control-of-mariana-dam-litigation-h",
-      "title": "Fight for control of Mariana Dam litigation heads to Court of Appeal",
-      "url": "https://www.legalfutures.co.uk/latest-news/fight-for-control-of-mariana-dam-litigation-heads-to-court-of-appeal",
-      "source": "Legal Futures",
-      "region": "UK",
-      "date": "2026-11-18T00:01:55.000Z",
-      "summary": "The battle for control of the Mariana Dam litigation is to go on after the Court of Appeal granted leave to appeal last month’s High Court ruling in favour of class action firm PGMBM.\nThe post Fight for control of Mariana Dam litigation heads to Court of Appeal appeared first on Legal Futures.",
-      "tags": [
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 4
-    },
-    {
-      "id": "abovethelaw-com-2026-11-alitos-long-term-plan-outlast-every-supreme-court-justic",
-      "title": "Alito’s Long-Term Plan: Outlast Every Supreme Court Justice In History",
-      "url": "https://abovethelaw.com/2026/11/alitos-long-term-plan-outlast-every-supreme-court-justice-in-history/",
-      "source": "Above the Law",
-      "region": "US",
-      "date": "2026-11-17T19:42:00.000Z",
-      "summary": "His retirement timeline comes with an AI apocalypse caveat.\nThe post Alito’s Long-Term Plan: Outlast Every Supreme Court Justice In History appeared first on Above the Law.",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-lawnext-com-2026-11-study-finds-chatgpt-tracking-tag-in-298-federal-court-ca",
-      "title": "Study Finds ChatGPT Tracking Tag in 298 Federal Court Cases and 133 SEC Filings",
-      "url": "https://www.lawnext.com/2026/11/study-finds-chatgpt-tracking-tag-in-298-federal-court-cases-and-133-sec-filings.html",
-      "source": "LawNext",
-      "region": "US",
-      "date": "2026-11-17T18:25:47.000Z",
-      "summary": "A study released today found ChatGPT’s link-tracking tag in 298 federal court cases across 71 courts, 133 filings with the U.S. Securities and Exchange Commission, and a host of peer-reviewed papers, government documents, and Wikipedia articles. When ChatGPT provides a user with a hyperlink, it adds the tag, “utm_source=chatgpt.com.” Anyone paying attention can simply delete […]",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "abovethelaw-com-2026-11-judge-orders-trump-administration-to-produce-the-biglaw-",
-      "title": "Judge Orders Trump Administration To Produce The Biglaw Deals And The Emails Behind Them",
-      "url": "https://abovethelaw.com/2026/11/judge-orders-trump-administration-to-produce-the-biglaw-deals-and-the-emails-behind-them/",
-      "source": "Above the Law",
-      "region": "US",
-      "date": "2026-11-17T18:15:00.000Z",
-      "summary": "Turns out you can’t buy your way out of discovery.\nThe post Judge Orders Trump Administration To Produce The Biglaw Deals And The Emails Behind Them appeared first on Above the Law.",
-      "tags": [
-        "AI in Law",
-        "Legal Market",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "verfassungsblog-de-the-great-norwegian-reset-",
-      "title": "The Great Norwegian Reset",
-      "url": "https://verfassungsblog.de/the-great-norwegian-reset/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-11-17T16:51:02.000Z",
-      "summary": "On 13 November 2026, the Norwegian Supreme Court delivered a landmark judgment in the North Sea Fields case. The Court held that environmental impact assessments (EIAs) must address downstream emissions from burning extracted oil and gas (Scope 3). Just as the ICJ reframed States’ responsibility for climate change in what has been called the Great Reset, the Norwegian Supreme Court’s judgment may ",
-      "tags": [
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 4
-    },
-    {
-      "id": "www-lawnext-com-2026-11-mediation-fails-to-resolve-fastcase-alexi-lawsuit-over-a",
-      "title": "Mediation Fails to Resolve Fastcase-Alexi Lawsuit Over Alleged Data Misuse",
-      "url": "https://www.lawnext.com/2026/11/mediation-fails-to-resolve-fastcase-alexi-lawsuit-over-alleged-data-misuse.html",
-      "source": "LawNext",
-      "region": "US",
-      "date": "2026-11-17T16:16:40.000Z",
-      "summary": "As the federal court lawsuit between legal research companies Fastcase, which is now owned by Clio, and Alexi nears it first anniversary, an attempt to resolve the dispute through court-ordered mediation has failed to achieve a settlement. Fastcase sued the Toronto-based Alexi on Dec. 2, 2025, alleging breach of contract, trademark infringement and trade secret […]",
-      "tags": [
-        "AI in Law",
-        "Legal Tech",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 5
     }
   ]
 }
