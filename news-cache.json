@@ -1,6 +1,21 @@
 {
-  "lastUpdated": "2026-12-20T11:38:30.862Z",
+  "lastUpdated": "2026-12-21T14:14:35.367Z",
   "articles": [
+    {
+      "id": "blogs-thomsonreuters-com-legal-blog-ai-data-governance-corporate-legal-questions",
+      "title": "What happens to your data after you hit upload",
+      "url": "https://blogs.thomsonreuters.com/legal-blog/ai-data-governance-corporate-legal-questions/",
+      "source": "Thomson Reuters",
+      "region": "Global",
+      "date": "2026-12-21T14:00:16.000Z",
+      "summary": "In the early days of generative AI, plenty of legal departments discovered their own employees were already using consumer …\nThe post What happens to your data after you hit upload appeared first on Thomson Reuters Law Blog.",
+      "tags": [
+        "AI in Law",
+        "In-House Counsel"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
     {
       "id": "abovethelaw-com-2026-06-associate-compensation-scorecard-the-2026-summer-of-sala",
       "title": "Associate Compensation Scorecard: The 2026 Biglaw Bonus And Salary Tracker",
@@ -1627,52 +1642,6 @@
       ],
       "relevance": "medium",
       "score": 4
-    },
-    {
-      "id": "verfassungsblog-de-myanmar-icj-israel-",
-      "title": "After Myanmar",
-      "url": "https://verfassungsblog.de/myanmar-icj-israel/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-11-20T18:28:43.000Z",
-      "summary": "On 19 November 2026, the International Court of Justice found that Myanmar committed genocide against the Rohingya in northern Rakhine State. For the first time in history, the Court held a state responsible for committing genocide, and not only for failing to prevent or punish it. What does this mean for South Africa v. Israel? I want to look at the judgment with two pairs of lenses. Through a fo",
-      "tags": [
-        "AI in Law",
-        "Regulation",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 4
-    },
-    {
-      "id": "verfassungsblog-de-icj-the-gambia-v-myanmar-",
-      "title": "“The Court Has Now Opened the Door”",
-      "url": "https://verfassungsblog.de/icj-the-gambia-v-myanmar/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-11-20T18:17:57.000Z",
-      "summary": "Thousands of miles separate The Gambia’s Atlantic coast from the villages and towns of Myanmar’s Rohingya. Yet in 2019, it was the small West African state that brought a case against Myanmar before the International Court of Justice (ICJ) in The Hague, accusing it of genocide. Seven years later, the Court has found Myanmar responsible. This marks the first time that the ICJ has held a state direc",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "verfassungsblog-de-atalay-turkey-ecthr-",
-      "title": "The Force of Recognition and the Limits of Remedy",
-      "url": "https://verfassungsblog.de/atalay-turkey-ecthr/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-11-20T11:44:48.000Z",
-      "summary": "On November 17 2026, the European Court of Human Rights (ECtHR) ordered Türkiye to put an end to the detention of Şerafettin Can Atalay and enable him to take up his seat in the Parliament. Elected in May 2023, Atalay remains behind bars despite two Constitutional Court judgments ordering his release. The ruling is unlikely to change Atalay’s fate. Yet it confirms that the Constitutional Court can",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 5
     }
   ]
 }
