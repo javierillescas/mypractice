@@ -1,6 +1,97 @@
 {
-  "lastUpdated": "2026-12-21T14:14:35.367Z",
+  "lastUpdated": "2026-12-22T13:29:15.729Z",
   "articles": [
+    {
+      "id": "verfassungsblog-de-ukraines-quiet-court-",
+      "title": "Ukraine’s Quiet Court",
+      "url": "https://verfassungsblog.de/ukraines-quiet-court/",
+      "source": "Verfassungsblog",
+      "region": "EU",
+      "date": "2026-12-22T08:10:28.000Z",
+      "summary": "On 11 December 2026, the Venice Commission issued an opinion on the state of constitutional justice in Ukraine. It warned that the country should urgently correct course and appoint new judges to the bench to prevent the Constitutional Court from becoming paralysed. Ukraine’s constitutional jurisprudence has indeed been sleepwalking into insignificance – a state of affairs further exacerbated by t",
+      "tags": [
+        "AI in Law",
+        "Legal Reasoning"
+      ],
+      "relevance": "high",
+      "score": 6
+    },
+    {
+      "id": "www-legalfutures-co-uk-latest-news-sra-heaps-pressure-on-managers-of-high-volume",
+      "title": "SRA heaps pressure on managers of high-volume claims firms",
+      "url": "https://www.legalfutures.co.uk/latest-news/sra-heaps-pressure-on-managers-of-high-volume-claims-firms",
+      "source": "Legal Futures",
+      "region": "UK",
+      "date": "2026-12-22T00:05:17.000Z",
+      "summary": "The demise of the motor finance redress scheme puts more pressure on the bosses of law firms handling high-volume consumer claims to “consider their business arrangements”, the SRA has warned.\nThe post SRA heaps pressure on managers of high-volume claims firms appeared first on Legal Futures.",
+      "tags": [
+        "AI in Law",
+        "Regulation",
+        "Legal Market"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "www-legalfutures-co-uk-latest-news-justice-calls-for-courts-inspectorate-to-fill",
+      "title": "JUSTICE calls for Courts Inspectorate to fill accountability hole",
+      "url": "https://www.legalfutures.co.uk/latest-news/justice-calls-for-courts-inspectorate-to-fill-accountability-hole",
+      "source": "Legal Futures",
+      "region": "UK",
+      "date": "2026-12-22T00:02:05.000Z",
+      "summary": "Campaign group JUSTICE has called for the creation of an independent Courts Inspectorate “as a priority” to make courts and tribunals “fairer, and more accountable”.\nThe post JUSTICE calls for Courts Inspectorate to fill accountability hole appeared first on Legal Futures.",
+      "tags": [
+        "AI in Law",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "abovethelaw-com-2026-12-biglaw-firm-delivers-a-holiday-double-whammy-with-raises",
+      "title": "Biglaw Firm Delivers A Holiday Double Whammy With Raises And Bonuses",
+      "url": "https://abovethelaw.com/2026/12/biglaw-firm-delivers-a-holiday-double-whammy-with-raises-and-bonuses/",
+      "source": "Above the Law",
+      "region": "US",
+      "date": "2026-12-21T18:41:00.000Z",
+      "summary": "Associates will be bringing home some serious cash in 2027.\nThe post Biglaw Firm Delivers A Holiday Double Whammy With Raises And Bonuses appeared first on Above the Law.",
+      "tags": [
+        "AI in Law",
+        "Legal Market"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "abovethelaw-com-2026-12-nothing-to-see-here-supreme-court-walls-off-the-justices",
+      "title": "Nothing To See Here: Supreme Court Walls Off ‘The Justices’ Actions In Response To The Dobbs Leak’",
+      "url": "https://abovethelaw.com/2026/12/nothing-to-see-here-supreme-court-walls-off-the-justices-actions-in-response-to-the-dobbs-leak/",
+      "source": "Above the Law",
+      "region": "US",
+      "date": "2026-12-21T16:31:00.000Z",
+      "summary": "The institution that called the leak a 'singular and egregious breach' would really prefer you didn't look too closely.\nThe post Nothing To See Here: Supreme Court Walls Off ‘The Justices’ Actions In Response To The Dobbs Leak’ appeared first on Above the Law.",
+      "tags": [
+        "In-House Counsel",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 4
+    },
+    {
+      "id": "abovethelaw-com-2026-12-biglaw-firm-delivers-on-raises-just-in-time-for-the-holi",
+      "title": "Biglaw Firm Delivers On Raises Just In Time For The Holidays",
+      "url": "https://abovethelaw.com/2026/12/biglaw-firm-delivers-on-raises-just-in-time-for-the-holidays/",
+      "source": "Above the Law",
+      "region": "US",
+      "date": "2026-12-21T15:42:00.000Z",
+      "summary": "More money is on the way for associates at this global law firm.\nThe post Biglaw Firm Delivers On Raises Just In Time For The Holidays appeared first on Above the Law.",
+      "tags": [
+        "AI in Law",
+        "Legal Market"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
     {
       "id": "blogs-thomsonreuters-com-legal-blog-ai-data-governance-corporate-legal-questions",
       "title": "What happens to your data after you hit upload",
