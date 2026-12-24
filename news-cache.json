@@ -1,6 +1,36 @@
 {
-  "lastUpdated": "2026-12-23T13:06:14.964Z",
+  "lastUpdated": "2026-12-24T13:14:09.438Z",
   "articles": [
+    {
+      "id": "verfassungsblog-de-consultation-and-custom-",
+      "title": "Consultation and Custom",
+      "url": "https://verfassungsblog.de/consultation-and-custom/",
+      "source": "Verfassungsblog",
+      "region": "EU",
+      "date": "2026-12-23T23:09:21.000Z",
+      "summary": "On 9 December 2026, the High Court of New Zealand handed down its judgment in Lawyers for Climate Action New Zealand Incorporated v The Minister of Climate Change. The judgment clarifies key aspects of the operation of Aotearoa New Zealand’s climate legislation. It reinforces procedural constraints on climate policy-making by clarifying that material changes to climate policy require genuine consu",
+      "tags": [
+        "AI in Law",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "www-scotusblog-com-2026-12-senator-proposes-new-limits-on-supreme-court-service-",
+      "title": "Senator proposes new limits on Supreme Court service",
+      "url": "https://www.scotusblog.com/2026/12/senator-proposes-new-limits-on-supreme-court-service/",
+      "source": "SCOTUSblog",
+      "region": "US",
+      "date": "2026-12-23T14:00:00.000Z",
+      "summary": "Plus, what explains the decrease in interim docket activity?",
+      "tags": [
+        "AI in Law",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
     {
       "id": "www-lawnext-com-2026-12-clios-joshua-lenon-on-what-the-2026-legal-trends-report-",
       "title": "Clio’s Joshua Lenon on what the 2026 Legal Trends Report Reveals about AI’s ROI for Law Firms",
@@ -1498,160 +1528,6 @@
       "region": "US",
       "date": "2026-11-24T14:00:00.000Z",
       "summary": "Plus, the Supreme Court and profanity.",
-      "tags": [
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-legalfutures-co-uk-associate-news-sra-compliance-hybrid-working-and-it-what-",
-      "title": "SRA compliance, hybrid working, and IT: What your managing partner needs to know",
-      "url": "https://www.legalfutures.co.uk/associate-news/sra-compliance-hybrid-working-and-it-what-your-managing-partner-needs-to-know",
-      "source": "Legal Futures",
-      "region": "UK",
-      "date": "2026-11-24T11:49:22.000Z",
-      "summary": "33% of law firms told us they’re not confident their IT set-up would hold up under SRA scrutiny, particularly when it comes to hybrid working. Here’s a practical checklist to find out where your firm stands before a client or a regulator asks first.\nThe post SRA compliance, hybrid working, and IT: What your managing partner needs to know appeared first on Legal Futures.",
-      "tags": [
-        "Regulation",
-        "Legal Market"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-artificiallawyer-com-2026-11-24-catherine-bamford-joins-document-drafter-as-",
-      "title": "Catherine Bamford Joins Document Drafter as Evangelist",
-      "url": "https://www.artificiallawyer.com/2026/11/24/catherine-bamford-joins-document-drafter-as-evangelist/",
-      "source": "Artificial Lawyer",
-      "region": "Global",
-      "date": "2026-11-24T08:12:23.000Z",
-      "summary": "Document Drafter has hired document automation guru, Catherine Bamford, as an Evangelist to help law firms in their transition into the world of decentralised AI ...",
-      "tags": [
-        "AI in Law",
-        "Legal Market",
-        "Legal Tech"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-legalfutures-co-uk-latest-news-ai-native-litigation-firm-goes-live-after-sra",
-      "title": "AI-native litigation firm goes live after SRA approval",
-      "url": "https://www.legalfutures.co.uk/latest-news/ai-native-litigation-firm-goes-live-after-sra-approval",
-      "source": "Legal Futures",
-      "region": "UK",
-      "date": "2026-11-24T00:07:09.000Z",
-      "summary": "An AI-powered but “human first” law firm offering fixed-price litigation has formally launched today. It also offers fixed-fee legal document reviews.\nThe post AI-native litigation firm goes live after SRA approval appeared first on Legal Futures.",
-      "tags": [
-        "AI in Law",
-        "Regulation",
-        "Legal Market",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 4
-    },
-    {
-      "id": "www-legalfutures-co-uk-latest-news-sales-train-lawyers-of-future-without-ai-so-t",
-      "title": "Sales: Train lawyers of future without AI so they can supervise it",
-      "url": "https://www.legalfutures.co.uk/latest-news/sales-train-lawyers-of-future-without-ai-so-they-can-supervise-it",
-      "source": "Legal Futures",
-      "region": "UK",
-      "date": "2026-11-24T00:06:39.000Z",
-      "summary": "Increasing use of AI may lead to a smaller, better-trained “expert cadre” of lawyers and judges to supervise it, the deputy president of the Supreme Court has predicted.\nThe post Sales: Train lawyers of future without AI so they can supervise it appeared first on Legal Futures.",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 4
-    },
-    {
-      "id": "abovethelaw-com-2026-11-trumps-sparklemagic-lawyer-informs-friendly-judge-that-h",
-      "title": "Trump’s Sparklemagic Lawyer Informs Friendly Judge That His Order Is More Of A Suggestion",
-      "url": "https://abovethelaw.com/2026/11/trumps-sparklemagic-lawyer-informs-friendly-judge-that-his-order-is-more-of-a-suggestion/",
-      "source": "Above the Law",
-      "region": "US",
-      "date": "2026-11-23T19:42:00.000Z",
-      "summary": "Making the plaintiff sit for a depo? How dare you!\nThe post Trump’s Sparklemagic Lawyer Informs Friendly Judge That His Order Is More Of A Suggestion appeared first on Above the Law.",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "verfassungsblog-de-constitutional-price-of-doing-nothing-poland-",
-      "title": "On the Tragic Constitutional Price of Doing Nothing",
-      "url": "https://verfassungsblog.de/constitutional-price-of-doing-nothing-poland/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-11-23T19:08:54.000Z",
-      "summary": "Before we rush to pass honest judgments on the actions taken by Judge Anna Korwin-Piotrowska aimed at saving whatever still remains of the authority of the Constitution, we need to be honest about the starting point of our discussion and embrace its broader constitutional context. While the critique they offer along the lines of correct-incorrect dichotomy might be appropriate for our good faith d",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 4
-    },
-    {
-      "id": "abovethelaw-com-2026-11-sam-alito-jokes-about-ai-brain-upload-staying-on-supreme",
-      "title": "Sam Alito Jokes About AI Brain Upload Staying On Supreme Court Forever",
-      "url": "https://abovethelaw.com/2026/11/sam-alito-jokes-about-ai-brain-upload-staying-on-supreme-court-forever/",
-      "source": "Above the Law",
-      "region": "US",
-      "date": "2026-11-23T19:02:00.000Z",
-      "summary": "The unfunny premise is that he really does see his job as a divine right.\nThe post Sam Alito Jokes About AI Brain Upload Staying On Supreme Court Forever appeared first on Above the Law.",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "abovethelaw-com-2026-11-legal-ethics-roundup-doj-shuns-aba-ethics-rules-new-opin",
-      "title": "Legal Ethics Roundup: DOJ Shuns ABA Ethics Rules, New Opinion On Client Fraud, Katie Zacharia Bar Probe, SCOTUS Reform, Multijurisdictional Practice, Judicial Disclosures, AI Ethics Tracker & More",
-      "url": "https://abovethelaw.com/2026/11/legal-ethics-roundup-doj-shuns-aba-ethics-rules-new-opinion-on-client-fraud-katie-zacharia-bar-probe-scotus-reform-multijurisdictional-practice-judicial-disclosures-ai-ethics-tracker-more/",
-      "source": "Above the Law",
-      "region": "US",
-      "date": "2026-11-23T16:37:45.000Z",
-      "summary": "Your tour of all things related to lawyer and judicial ethics, with University of Houston law professor Renee Knake Jefferson.\nThe post Legal Ethics Roundup: DOJ Shuns ABA Ethics Rules, New Opinion On Client Fraud, Katie Zacharia Bar Probe, SCOTUS Reform, Multijurisdictional Practice, Judicial Disclosures, AI Ethics Tracker & More appeared first on Above the Law.",
-      "tags": [
-        "AI in Law",
-        "Regulation",
-        "In-House Counsel",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 5
-    },
-    {
-      "id": "verfassungsblog-de-gambia-v-myanmar-violence-women-",
-      "title": "What the ICJ’s Judgment Means for Rohingya Women",
-      "url": "https://verfassungsblog.de/gambia-v-myanmar-violence-women/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-11-23T14:15:38.000Z",
-      "summary": "For years, Rohingya women who survived rape and torture at the hands of Myanmar’s military were met with denial. Now, the ICJ’s historic genocide ruling has given their testimonies new weight and recognition. But the violence against the Rohingya continues, and many survivors remain displaced. Their stories offer a powerful reminder of what justice must ultimately deliver: safety, dignity and the ",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-scotusblog-com-2026-11-justice-sotomayor-addresses-supreme-court-term-limits",
-      "title": "Justice Sotomayor addresses Supreme Court term limits",
-      "url": "https://www.scotusblog.com/2026/11/justice-sotomayor-addresses-supreme-court-term-limits/",
-      "source": "SCOTUSblog",
-      "region": "US",
-      "date": "2026-11-23T14:00:00.000Z",
-      "summary": "Plus, even justices have regrets.",
       "tags": [
         "Legal Reasoning"
       ],
