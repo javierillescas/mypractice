@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T13:02:58.080Z",
+  "lastUpdated": "2026-12-26T12:26:19.215Z",
   "articles": [
     {
       "id": "abovethelaw-com-2026-12-biglaw-firm-matches-market-raises-and-bonuses-but-associ",
@@ -12,6 +12,21 @@
       "tags": [
         "AI in Law",
         "Legal Market"
+      ],
+      "relevance": "medium",
+      "score": 3
+    },
+    {
+      "id": "-consultation-and-custom-",
+      "title": "Consultation and Custom",
+      "url": "/consultation-and-custom/",
+      "source": "Verfassungsblog",
+      "region": "EU",
+      "date": "2026-12-23T23:09:21.000Z",
+      "summary": "On 9 December 2026, the High Court of New Zealand handed down its judgment in Lawyers for Climate Action New Zealand Incorporated v The Minister of Climate Change. The judgment clarifies key aspects of the operation of Aotearoa New Zealand’s climate legislation. It reinforces procedural constraints on climate policy-making by clarifying that material changes to climate policy require genuine consu",
+      "tags": [
+        "AI in Law",
+        "Legal Reasoning"
       ],
       "relevance": "medium",
       "score": 3
@@ -1411,53 +1426,6 @@
       ],
       "relevance": "medium",
       "score": 4
-    },
-    {
-      "id": "ukconstitutionallaw-org-2026-11-26-bernard-keenan-and-nahide-basri-how-the-gover",
-      "title": "Bernard Keenan and Nahide Basri: How the Government Lost Control of Neither Confirm Nor Deny: Apple v Home Secretary in the IPT",
-      "url": "https://ukconstitutionallaw.org/2026/11/26/bernard-keenan-and-nahide-basri-how-the-government-lost-control-of-neither-confirm-nor-deny-apple-v-home-secretary-in-the-ipt/",
-      "source": "UK Constitutional Law",
-      "region": "UK",
-      "date": "2026-11-26T09:00:00.000Z",
-      "summary": "Introduction On 19th November 2026 the Investigatory Powers Tribunal (IPT) handed down a short but significant judgment in Apple’s challenge to the Home Secretary’s order concerning its encrypted iCloud service known as Advanced Data Protection. The Tribunal (Lady Carmichael, Chamberlain J and Johnson J) rejected the Government’s argument that it would damage national security to […]",
-      "tags": [
-        "AI in Law",
-        "In-House Counsel",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 4
-    },
-    {
-      "id": "www-legalfutures-co-uk-latest-news-mps-sra-not-equipped-to-restrain-oppressive-l",
-      "title": "MPs: SRA not equipped to restrain oppressive litigation by solicitors",
-      "url": "https://www.legalfutures.co.uk/latest-news/mps-sra-not-equipped-to-restrain-oppressive-litigation-by-solicitors",
-      "source": "Legal Futures",
-      "region": "UK",
-      "date": "2026-11-26T00:07:40.000Z",
-      "summary": "MPs have expressed concern that the Solicitors Regulation Authority is “not equipped” to hold solicitors to account for oppressive litigation conduct.\nThe post MPs: SRA not equipped to restrain oppressive litigation by solicitors appeared first on Legal Futures.",
-      "tags": [
-        "AI in Law",
-        "Regulation",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 4
-    },
-    {
-      "id": "abovethelaw-com-2026-11-biglaws-ai-shift-is-changing-how-legal-work-gets-priced-",
-      "title": "Biglaw’s AI Shift Is Changing How Legal Work Gets Priced",
-      "url": "https://abovethelaw.com/2026/11/biglaws-ai-shift-is-changing-how-legal-work-gets-priced/",
-      "source": "Above the Law",
-      "region": "US",
-      "date": "2026-11-25T21:00:00.000Z",
-      "summary": "Alternative fee arrangements are gaining ground at the largest of law firms.\nThe post Biglaw’s AI Shift Is Changing How Legal Work Gets Priced appeared first on Above the Law.",
-      "tags": [
-        "AI in Law",
-        "Legal Market"
-      ],
-      "relevance": "medium",
-      "score": 3
     }
   ]
 }
