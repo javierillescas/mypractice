@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-30T13:40:15.804Z",
+  "lastUpdated": "2026-12-31T13:53:42.969Z",
   "articles": [
+    {
+      "id": "abovethelaw-com-2026-12-floridas-agentic-ai-ethics-opinion-mostly-right-if-only-",
+      "title": "Florida’s Agentic AI Ethics Opinion: Mostly Right. If Only It Knew When to Stop",
+      "url": "https://abovethelaw.com/2026/12/floridas-agentic-ai-ethics-opinion-mostly-right-if-only-it-knew-when-to-stop/",
+      "source": "Above the Law",
+      "region": "US",
+      "date": "2026-12-30T17:49:00.000Z",
+      "summary": "Why can’t we just say the lawyer is responsible for what the AI does and leave it at that rather than impose requirements that defeat the time-saving purpose of agent use?\nThe post Florida’s Agentic AI Ethics Opinion: Mostly Right. If Only It Knew When to Stop appeared first on Above the Law.",
+      "tags": [
+        "AI in Law",
+        "Regulation",
+        "Legal Reasoning"
+      ],
+      "relevance": "medium",
+      "score": 4
+    },
     {
       "id": "abovethelaw-com-2026-12-biglaw-firm-matches-market-raises-and-bonuses-but-associ",
       "title": "Biglaw Firm Matches Market Raises And Bonuses, But Associates Aren’t Feeling The Holiday Cheer",
@@ -1290,83 +1306,6 @@
       ],
       "relevance": "medium",
       "score": 3
-    },
-    {
-      "id": "verfassungsblog-de-why-the-court-of-justice-should-say-no-again-to-eu-accession-",
-      "title": "Why the Court of Justice Should Say No Again to EU Accession to the ECHR",
-      "url": "https://verfassungsblog.de/why-the-court-of-justice-should-say-no-again-to-eu-accession-to-the-echr/",
-      "source": "Verfassungsblog",
-      "region": "EU",
-      "date": "2026-12-01T13:41:29.000Z",
-      "summary": "On 7–8 December 2026, the Court of Justice will hold a two-day oral hearing in Opinion 1/25 (EU Accession to the ECHR III) on whether the revised draft accession agreement on the EU’s accession to the ECHR is compatible with the EU Treaties. The Court should find that it is not. In Opinion 2/13 (EU Accession to the ECHR II), the Court held that it would not allow the ECtHR to review CFSP legal act",
-      "tags": [
-        "AI in Law",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-artificiallawyer-com-2026-12-01-product-walk-through-lexical-labs-tiro-pro-",
-      "title": "Product Walk Through: Lexical Labs – Tiro Pro",
-      "url": "https://www.artificiallawyer.com/2026/12/01/product-walk-through-lexical-labs-tiro-pro/",
-      "source": "Artificial Lawyer",
-      "region": "Global",
-      "date": "2026-12-01T08:04:06.000Z",
-      "summary": "This week’s AL TV Product Walk Through is with Lexical Labs and shows what its new Tiro Pro agentic contract AI platform can do. In ...",
-      "tags": [
-        "AI in Law",
-        "Legal Tech"
-      ],
-      "relevance": "medium",
-      "score": 4
-    },
-    {
-      "id": "abovethelaw-com-2026-11-this-biglaw-founder-beat-truman-at-the-supreme-court-the",
-      "title": "This Biglaw Founder Beat Truman At The Supreme Court, Then Defended Segregation",
-      "url": "https://abovethelaw.com/2026/11/this-biglaw-founder-beat-truman-at-the-supreme-court-then-defended-segregation/",
-      "source": "Above the Law",
-      "region": "US",
-      "date": "2026-11-30T23:38:00.000Z",
-      "summary": "A former solicitor general and White House nominee, on the wrong side of ‘separate but equal.’\nThe post This Biglaw Founder Beat Truman At The Supreme Court, Then Defended Segregation appeared first on Above the Law.",
-      "tags": [
-        "Legal Market",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "www-lawnext-com-2026-11-amazon-becomes-the-fifth-tech-giant-to-target-legal-alon",
-      "title": "Amazon Becomes the Fifth Tech Giant to Target Legal — Along With the Productivity Tools Lawyers Use Every Day",
-      "url": "https://www.lawnext.com/2026/11/amazon-becomes-the-fifth-tech-giant-to-target-legal-along-with-the-productivity-tools-lawyers-use-every-day.html",
-      "source": "LawNext",
-      "region": "US",
-      "date": "2026-11-30T22:11:42.000Z",
-      "summary": "Amazon Web Services today became the fifth major technology company in less than seven months to launch an AI offering for the legal market, introducing legal-specific agents, skills and integrations for its AWS Quick workspace, with partners that include Thomson Reuters, Harvey, Legora, Clio and NetDocuments. In the same announcement, AWS introduced Quick Docs, Quick […]",
-      "tags": [
-        "AI in Law",
-        "Legal Market",
-        "Legal Education"
-      ],
-      "relevance": "medium",
-      "score": 3
-    },
-    {
-      "id": "abovethelaw-com-2026-11-legal-ethics-roundup-martin-loses-ethics-bid-doj-corrupt",
-      "title": "Legal Ethics Roundup: Martin Loses Ethics Bid, DOJ Corruption Prosecutions In Peril, AI Hallucination = Lawyer Suspension, Creative Court Filings, Alito v. Raskin, CA Lawyer Misconduct Surge & More",
-      "url": "https://abovethelaw.com/2026/11/legal-ethics-roundup-martin-loses-ethics-bid-doj-corruption-prosecutions-in-peril-ai-hallucination-lawyer-suspension-creative-court-filings-alito-v-raskin-ca-lawyer-misconduct-surge-mor/",
-      "source": "Above the Law",
-      "region": "US",
-      "date": "2026-11-30T17:59:00.000Z",
-      "summary": "Your tour of all things related to lawyer and judicial ethics, with University of Houston law professor Renee Knake Jefferson.\nThe post Legal Ethics Roundup: Martin Loses Ethics Bid, DOJ Corruption Prosecutions In Peril, AI Hallucination = Lawyer Suspension, Creative Court Filings, Alito v. Raskin, CA Lawyer Misconduct Surge & More appeared first on Above the Law.",
-      "tags": [
-        "AI in Law",
-        "Regulation",
-        "Legal Reasoning"
-      ],
-      "relevance": "medium",
-      "score": 4
     }
   ]
 }
